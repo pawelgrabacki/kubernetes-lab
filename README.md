@@ -1,6 +1,6 @@
-# k8s-tests
+# kubernetes-lab
 
-Personal Kubernetes practice repo  
+ 
   
     
 
